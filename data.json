@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Cheeseburger",
+    "price": 5.99,
+    "imgSrc": "https://png.pngtree.com/png-vector/20240829/ourmid/pngtree-delicious-and-testy-cheese-burger-png-image_13659847.png"
+  },
+  {
+    "id": 2,
+    "name": "Pizza",
+    "price": 8.99,
+    "imgSrc": "https://hips.hearstapps.com/hmg-prod/images/classic-cheese-pizza-recipe-2-64429a0cb408b.jpg?crop=0.6666666666666667xw:1xh;center,top&resize=1200:*"
+  },
+  {
+    "id": 3,
+    "name": "Tacos",
+    "price": 3.99,
+    "imgSrc": "https://img.magnific.com/free-psd/delicious-ground-beef-tacos-with-fresh-toppings_191095-86352.jpg?semt=ais_hybrid&w=740&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Sushi",
+    "price": 11.99,
+    "imgSrc": "https://int.japanesetaste.com/cdn/shop/articles/how-to-make-makizushi-sushi-rolls-japanese-taste_09423a89-43c3-4c23-bcc9-857db5f85236.webp?v=1763449768&width=5760"
+  },
+  {
+    "id": 5,
+    "name": "Pasta",
+    "price": 9.99,
+    "imgSrc": "https://www.sharmispassions.com/wp-content/uploads/2020/03/WhiteSaucePasta6.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Fried Chicken",
+    "price": 7.99,
+    "imgSrc": "https://img.magnific.com/free-psd/crispy-fried-chicken-bucket-delicious-treat_191095-86006.jpg?semt=ais_hybrid&w=740&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Grilled Cheese Sandwich",
+    "price": 4.99,
+    "imgSrc": "https://cdn.loveandlemons.com/wp-content/uploads/2023/01/grilled-cheese.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Steak",
+    "price": 15.99,
+    "imgSrc": "https://www.southernliving.com/thmb/kvc-GEET2S2yZL5WK1H-J_dg_kM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Cowboy_Steaks_004-293d0925063f493e943a7c501f5cbc6e.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Caesar Salad",
+    "price": 6.99,
+    "imgSrc": "https://www.eatingwell.com/thmb/xzR1INWu-qKNgOqwG4cIMERqsMo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/eat-the-rainbow-chopped-salad-with-basil-mozzarella-beauty-184-278133-4000x4000-ef8f3f0ad7134d2b860c51f5e7b38ce5.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Chips",
+    "price": 8.49,
+    "imgSrc": "https://www.shutterstock.com/image-photo/colorful-mix-salty-snacks-beer-260nw-2593468019.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Ramen",
+    "price": 9.49,
+    "imgSrc": "https://peasandcrayons.com/wp-content/uploads/2020/04/spicy-vegetarian-ramen-recipe-3.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Burrito",
+    "price": 7.49,
+    "imgSrc": "https://static01.nyt.com/images/2024/01/10/multimedia/AS-Burrito-vzhk/AS-Burrito-vzhk-mediumSquareAt3X.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Pho",
+    "price": 8.99,
+    "imgSrc": "https://noshingwiththenolands.com/wp-content/uploads/2017/02/Vietnamese-Pho-Recipe-1200-x-1200.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Pad Thai",
+    "price": 9.99,
+    "imgSrc": "https://www.seriouseats.com/thmb/gLZ3ZlKXVTGpgspZvvS8Afnw2TA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/20250214-SEA-PadThai-AmandaSuarez-hero-4251c730d61a40ba935f2d43153d6862.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Gyro",
+    "price": 6.49,
+    "imgSrc": "https://thegreekfoodie.com/wp-content/uploads/2025/02/Chicken_Gyros_SQ.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Ice Cream",
+    "price": 3.99,
+    "imgSrc": "https://i2.wp.com/colorfulrecipes.com/wp-content/uploads/2024/05/orea-vanilla-ice-cream-1.jpg?fit=1013%2C1800&ssl=1"
+  },
+  {
+    "id": 17,
+    "name": "Smoothie",
+    "price": 4.99,
+    "imgSrc": "https://static01.nyt.com/images/2025/02/25/multimedia/Strawberry-Smoothie-cqzb/Strawberry-Smoothie-cqzb-videoSixteenByNineJumbo1600.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Apple Pie",
+    "price": 4.49,
+    "imgSrc": "https://www.tasteofhome.com/wp-content/uploads/2025/05/No-Bake-Apple-Pie_EXPS_FT25_25233_EC_0508_6.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Chocolate Cake",
+    "price": 5.49,
+    "imgSrc": "https://cdn.sprinklebakes.com/media/2023/08/Death-By-Chocolate-Cake-2.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Pancakes",
+    "price": 4.99,
+    "imgSrc": "https://www.allrecipes.com/thmb/ywrODZNVX6SDdyA3XqkgeqBF1M4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/21014-good-old-fashioned-pancakes-VAT-004-4x3-02-d6ce3b61def840fcaf40a43f805b733e.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Cupcake",
+    "price": 2.99,
+    "imgSrc": "https://bakewithshivesh.com/wp-content/uploads/2021/02/IMG_2671-scaled.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Crepes",
+    "price": 5.99,
+    "imgSrc": "https://www.recipetineats.com/tachyon/2025/11/Crepese-1.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Club Sandwich",
+    "price": 6.99,
+    "imgSrc": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7NUmLKC49DFdWbDQi7Pi1Yvlhxg9xlnQJjSW5wfSMpLGnNRPUsgfrca35&s=10"
+  },
+  {
+    "id": 24,
+    "name": "Falafel",
+    "price": 5.49,
+    "imgSrc": "https://www.knowyourproduce.com/wp-content/uploads/2018/10/falafel-recipe-19.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Curry",
+    "price": 9.49,
+    "imgSrc": "https://cookingmadehealthy.com/wp-content/uploads/2019/01/Indian-Curry-Chicken-2.jpg"
+  }
+]
